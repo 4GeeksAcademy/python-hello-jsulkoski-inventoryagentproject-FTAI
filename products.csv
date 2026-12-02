@@ -1,0 +1,15 @@
+id,name,quantity,unit,category
+1,Arabica Coffee Beans,13,bags,coffee
+2,Robusta Coffee Beans,8,bags,coffee
+3,Decaf Coffee Beans,6,bags,coffee
+4,Oat Milk,42,liters,dairy & alternatives
+5,Whole Milk,40,liters,dairy & alternatives
+6,Almond Milk,5,liters,dairy & alternatives
+7,Vanilla Syrup,9,bottles,syrups
+8,Caramel Syrup,14,bottles,syrups
+9,Paper Cups 12oz,500,units,disposables
+10,Cup Lids,450,units,disposables
+11,Cane Sugar,18,kg,pantry
+12,Cocoa Powder,3,kg,pantry
+13,Hazelnut Syrup,3,bottles,syrups
+14,Mint Syrup,2,bottles,syrups
